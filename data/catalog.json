@@ -1,0 +1,2962 @@
+[
+  {
+    "name": "Global Skills Development Report",
+    "url": "https://www.shl.com/products/product-catalog/view/global-skills-development-report/",
+    "test_type": "A E B C D P",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Development-focused report generated from skills assessment data. Provides re-skilling and upskilling recommendations for individuals and teams."
+  },
+  {
+    "name": ".NET Framework 4.5",
+    "url": "https://www.shl.com/products/product-catalog/view/net-framework-4-5/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "Yes",
+    "description": ".NET Framework 4.5. Type: knowledge and skills assessment"
+  },
+  {
+    "name": ".NET MVC (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/net-mvc-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": ".NET MVC assessment. Type: knowledge and skills assessment"
+  },
+  {
+    "name": ".NET MVVM (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/net-mvvm-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": ".NET MVVM assessment. Type: knowledge and skills assessment"
+  },
+  {
+    "name": ".NET WCF (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/net-wcf-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": ".NET WCF assessment. Type: knowledge and skills assessment"
+  },
+  {
+    "name": ".NET WPF (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/net-wpf-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": ".NET WPF assessment. Type: knowledge and skills assessment"
+  },
+  {
+    "name": ".NET XAML (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/net-xaml-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": ".NET XAML assessment. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "Accounts Payable (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/accounts-payable-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Accounts Payable assessment. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "Accounts Payable Simulation (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/accounts-payable-simulation-new/",
+    "test_type": "S",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Accounts Payable Simulation assessment. Type: simulation-based assessment"
+  },
+  {
+    "name": "Accounts Receivable (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/accounts-receivable-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Accounts Receivable assessment. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "Accounts Receivable Simulation (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/accounts-receivable-simulation-new/",
+    "test_type": "S",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Accounts Receivable Simulation assessment. Type: simulation-based assessment"
+  },
+  {
+    "name": "ADO.NET (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/ado-net-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "ADO.NET assessment. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "Adobe Experience Manager (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/adobe-experience-manager-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Adobe Experience Manager assessment. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "Adobe Photoshop CC",
+    "url": "https://www.shl.com/products/product-catalog/view/adobe-photoshop-cc/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "Yes",
+    "description": "Adobe Photoshop CC. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "Aeronautical Engineering (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/aeronautical-engineering-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Aeronautical Engineering assessment. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "Aerospace Engineering (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/aerospace-engineering-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Aerospace Engineering assessment. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "Agile Software Development",
+    "url": "https://www.shl.com/products/product-catalog/view/agile-software-development/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Knowledge test on Agile methodologies including Scrum, Kanban, sprint planning, and agile principles."
+  },
+  {
+    "name": "Agile Testing (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/agile-testing-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Agile Testing assessment. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "AI Skills",
+    "url": "https://www.shl.com/products/product-catalog/view/ai-skills/",
+    "test_type": "P",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "AI Skills. Type: personality and behavioral assessment"
+  },
+  {
+    "name": "Amazon Web Services (AWS) Development (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/amazon-web-services-aws-development-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "AWS cloud development knowledge test covering EC2, S3, Lambda, DynamoDB, and cloud-native application development. 6 minutes."
+  },
+  {
+    "name": "Android Development (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/android-development-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Android Development assessment. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "Angular 6 (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/angular-6-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Knowledge test on Angular framework including components, services, routing, and TypeScript integration."
+  },
+  {
+    "name": "AngularJS (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/angularjs-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "AngularJS assessment. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "Apache Hadoop (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/apache-hadoop-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Apache Hadoop assessment. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "Apache Hadoop Extensions (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/apache-hadoop-extensions-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Apache Hadoop Extensions assessment. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "Apache HBase (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/apache-hbase-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Apache HBase assessment. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "Apache Hive (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/apache-hive-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Apache Hive assessment. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "Apache Kafka (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/apache-kafka-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Apache Kafka assessment. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "Apache Pig (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/apache-pig-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Apache Pig assessment. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "Apache Spark (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/apache-spark-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Apache Spark assessment. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "ASP .NET with C# (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/asp-net-with-c-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "ASP .NET with C# assessment. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "ASP.NET 4.5",
+    "url": "https://www.shl.com/products/product-catalog/view/asp-net-4-5/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "Yes",
+    "description": "ASP.NET 4.5. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "Assessment and Development Center Exercises",
+    "url": "https://www.shl.com/products/product-catalog/view/assessment-and-development-center-exercises/",
+    "test_type": "E",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Assessment and Development Center Exercises. Type: assessment exercise"
+  },
+  {
+    "name": "Automata - Fix (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/automata-fix-new/",
+    "test_type": "S",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Automated debugging assessment where candidates identify and fix bugs in existing code."
+  },
+  {
+    "name": "Automata - SQL (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/automata-sql-new/",
+    "test_type": "S",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Automated SQL assessment evaluating database query writing and optimization skills."
+  },
+  {
+    "name": "Automata (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/automata-new/",
+    "test_type": "S",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Automated coding assessment evaluating programming skills through algorithmic problem-solving tasks."
+  },
+  {
+    "name": "Automata Data Science (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/automata-data-science-new/",
+    "test_type": "S",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Automata Data Science assessment. Type: simulation-based assessment"
+  },
+  {
+    "name": "Automata Data Science Pro (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/automata-data-science-pro-new/",
+    "test_type": "S",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Automata Data Science Pro assessment. Type: simulation-based assessment"
+  },
+  {
+    "name": "Automata Front End",
+    "url": "https://www.shl.com/products/product-catalog/view/automata-front-end/",
+    "test_type": "S",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Automata Front End. Type: simulation-based assessment"
+  },
+  {
+    "name": "Automata Pro (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/automata-pro-new/",
+    "test_type": "S",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Automata Pro assessment. Type: simulation-based assessment"
+  },
+  {
+    "name": "Automata Selenium",
+    "url": "https://www.shl.com/products/product-catalog/view/automata-selenium/",
+    "test_type": "S",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Automata Selenium. Type: simulation-based assessment"
+  },
+  {
+    "name": "Automation Anywhere RPA Development (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/automation-anywhere-rpa-development-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Automation Anywhere RPA Development assessment. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "Automotive Engineering (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/automotive-engineering-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Automotive Engineering assessment. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "Basic Biology (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/basic-biology-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Basic Biology assessment. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "Basic Computer Literacy (Windows 10) (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/basic-computer-literacy-windows-10-new/",
+    "test_type": "S K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Basic Computer Literacy (Windows 10) assessment. Type: simulation-based assessment, knowledge and skills assessment"
+  },
+  {
+    "name": "Basic Statistics (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/basic-statistics-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Knowledge test covering statistical concepts including descriptive statistics, probability, distributions, and basic inferential statistics. 10 minutes."
+  },
+  {
+    "name": "Biochemistry (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/biochemistry-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Biochemistry assessment. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "Biotech Lab Techniques (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/biotech-lab-techniques-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Biotech Lab Techniques assessment. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "BizTalk (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/biztalk-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "BizTalk assessment. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "Business Communication (adaptive)",
+    "url": "https://www.shl.com/products/product-catalog/view/business-communication-adaptive/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "Yes",
+    "description": "Business Communication (adaptive). Type: knowledge and skills assessment"
+  },
+  {
+    "name": "Business Communications",
+    "url": "https://www.shl.com/products/product-catalog/view/business-communications/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Business Communications. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "C Programming (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/c-programming-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "C Programming assessment. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "C# Programming (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/c-programming-new-4039/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "C# Programming assessment. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "C++ Programming (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/c-programming-new-4122/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "C++ Programming assessment. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "Cardiology and Diabetes Management (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/cardiology-and-diabetes-management-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Cardiology and Diabetes Management assessment. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "Ceramic Engineering (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/ceramic-engineering-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Ceramic Engineering assessment. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "Chemical Engineering (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/chemical-engineering-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Chemical Engineering assessment. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "Cisco AppDynamics (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/cisco-appdynamics-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Cisco AppDynamics assessment. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "Civil Engineering (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/civil-engineering-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Civil Engineering assessment. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "Cloud Computing (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/cloud-computing-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Cloud Computing assessment. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "COBOL Programming (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/cobol-programming-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "COBOL Programming assessment. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "Computer Science (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/computer-science-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Computer Science assessment. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "Contact Center Call Simulation (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/contact-center-call-simulation-new/",
+    "test_type": "S",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Interactive simulation of inbound call handling for contact center agents. Tests real-time customer interaction, problem resolution, and communication skills. 15 minutes."
+  },
+  {
+    "name": "Conversational Multichat Simulation",
+    "url": "https://www.shl.com/products/product-catalog/view/conversational-multichat-simulation/",
+    "test_type": "S",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Conversational Multichat Simulation. Type: simulation-based assessment"
+  },
+  {
+    "name": "Core Java (Advanced Level) (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/core-java-advanced-level-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Advanced Java programming knowledge test covering concurrency, JVM internals, performance tuning, generics, design patterns, and enterprise-level Java concepts. For senior developers. 13 minutes."
+  },
+  {
+    "name": "Core Java (Entry Level) (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/core-java-entry-level-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Entry-level Java knowledge test covering basic constructs, OOP, data types, control flow, and fundamental Java programming. For junior developers and graduates."
+  },
+  {
+    "name": "Count Out The Money",
+    "url": "https://www.shl.com/products/product-catalog/view/count-out-the-money/",
+    "test_type": "K S",
+    "remote_testing": "Yes",
+    "adaptive_irt": "Yes",
+    "description": "Count Out The Money. Type: knowledge and skills assessment, simulation-based assessment"
+  },
+  {
+    "name": "CSS3 (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/css3-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "CSS3 assessment. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "Culinary Skills (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/culinary-skills-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Culinary Skills assessment. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "Customer Service Phone Simulation",
+    "url": "https://www.shl.com/products/product-catalog/view/customer-service-phone-simulation/",
+    "test_type": "B S",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Comprehensive phone-based customer service simulation combining personality, behavior, and situational elements. Tests end-to-end customer interaction skills. 20 minutes."
+  },
+  {
+    "name": "Cyber Risk (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/cyber-risk-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Cyber Risk assessment. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "Data Entry (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/data-entry-new/",
+    "test_type": "S",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Data Entry assessment. Type: simulation-based assessment"
+  },
+  {
+    "name": "Data Entry Alphanumeric Split Screen - US",
+    "url": "https://www.shl.com/products/product-catalog/view/data-entry-alphanumeric-split-screen-us/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Data Entry Alphanumeric Split Screen - US. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "Data Entry Numeric Split Screen - US",
+    "url": "https://www.shl.com/products/product-catalog/view/data-entry-numeric-split-screen-us/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Data Entry Numeric Split Screen - US. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "Data Entry Ten Key Split Screen",
+    "url": "https://www.shl.com/products/product-catalog/view/data-entry-ten-key-split-screen/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Data Entry Ten Key Split Screen. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "Data Science (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/data-science-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Data Science assessment. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "Data Warehousing Concepts",
+    "url": "https://www.shl.com/products/product-catalog/view/data-warehousing-concepts/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "Yes",
+    "description": "Data Warehousing Concepts. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "Dependability and Safety Instrument (DSI)",
+    "url": "https://www.shl.com/products/product-catalog/view/dependability-and-safety-instrument-dsi/",
+    "test_type": "P",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Personality-based assessment measuring integrity, reliability, and safety attitudes. Used for safety-critical roles, integrity screening, and dependability assessment across industries. 10 minutes."
+  },
+  {
+    "name": "Dermatology (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/dermatology-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Dermatology assessment. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "Desktop Support (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/desktop-support-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Desktop Support assessment. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "Digital Advertising (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/digital-advertising-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Digital Advertising assessment. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "Digital Readiness Development Report - IC",
+    "url": "https://www.shl.com/products/product-catalog/view/digital-readiness-development-report/",
+    "test_type": "P",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Digital Readiness Development Report - IC. Type: personality and behavioral assessment"
+  },
+  {
+    "name": "Digital Readiness Development Report - Manager",
+    "url": "https://www.shl.com/products/product-catalog/view/digital-readiness-development-report-manager/",
+    "test_type": "P",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Digital Readiness Development Report - Manager. Type: personality and behavioral assessment"
+  },
+  {
+    "name": "Docker (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/docker-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Knowledge test on Docker containerization including images, containers, Dockerfile, networking, volumes, and container orchestration basics. 10 minutes."
+  },
+  {
+    "name": "Dojo (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/dojo-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Dojo assessment. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "Drupal (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/drupal-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Drupal assessment. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "DSI v1.1 Interpretation Report",
+    "url": "https://www.shl.com/products/product-catalog/view/dsi-v1-1-interpretation-report/",
+    "test_type": "P",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "DSI v1.1 Interpretation Report. Type: personality and behavioral assessment"
+  },
+  {
+    "name": "Econometrics (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/econometrics-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Econometrics assessment. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "Economics (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/economics-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Economics assessment. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "Electrical and Electronics Engineering (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/electrical-and-electronics-engineering-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Electrical and Electronics Engineering assessment. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "Electrical Engineering (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/electrical-engineering-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Electrical Engineering assessment. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "Electronics & Telecommunications Engineering (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/electronics-and-telecommunications-engineering-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Electronics & Telecommunications Engineering assessment. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "Electronics and Embedded Systems Engineering (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/electronics-and-embedded-systems-engineering-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Electronics and Embedded Systems Engineering assessment. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "Electronics and Semiconductor Engineering (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/electronics-and-semiconductor-engineering-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Electronics and Semiconductor Engineering assessment. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "English Comprehension (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/english-comprehension-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "English Comprehension assessment. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "Enterprise Java Beans (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/enterprise-java-beans-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Enterprise Java Beans assessment. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "Enterprise Leadership Report 1.0",
+    "url": "https://www.shl.com/products/product-catalog/view/enterprise-leadership-report/",
+    "test_type": "P",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Leadership assessment report for enterprise-level leaders. Evaluates strategic leadership capabilities and executive-level competencies based on OPQ data."
+  },
+  {
+    "name": "Enterprise Leadership Report 2.0",
+    "url": "https://www.shl.com/products/product-catalog/view/enterprise-leadership-report-2-0/",
+    "test_type": "P",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Updated version of enterprise leadership report for senior executives. Evaluates strategic leadership, influence, and decision-making at the enterprise level."
+  },
+  {
+    "name": "Entry Level Customer Serv-Retail & Contact Center",
+    "url": "https://www.shl.com/products/product-catalog/view/entry-level-customer-serv-retail-and-contact-center/",
+    "test_type": "P C",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Entry Level Customer Serv-Retail & Contact Center. Type: personality and behavioral assessment, competency assessment"
+  },
+  {
+    "name": "ETL Testing (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/etl-testing-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "ETL Testing assessment. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "Executive Scenarios",
+    "url": "https://www.shl.com/products/product-catalog/view/executive-scenarios/",
+    "test_type": "B",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Executive Scenarios. Type: situational judgment/biodata assessment"
+  },
+  {
+    "name": "Executive Scenarios Narrative Report",
+    "url": "https://www.shl.com/products/product-catalog/view/executive-scenarios-narrative-report/",
+    "test_type": "B",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Executive Scenarios Narrative Report. Type: situational judgment/biodata assessment"
+  },
+  {
+    "name": "Executive Scenarios Profile Report",
+    "url": "https://www.shl.com/products/product-catalog/view/executive-scenarios-profile-report/",
+    "test_type": "B",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Executive Scenarios Profile Report. Type: situational judgment/biodata assessment"
+  },
+  {
+    "name": "ExpressJS (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/expressjs-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "ExpressJS assessment. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "Filing - Names (R1)",
+    "url": "https://www.shl.com/products/product-catalog/view/filing-names-r1/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Filing - Names (R1). Type: knowledge and skills assessment"
+  },
+  {
+    "name": "Filing - Numbers",
+    "url": "https://www.shl.com/products/product-catalog/view/filing-numbers/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Filing - Numbers. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "Financial Accounting (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/financial-accounting-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Knowledge test on financial accounting principles including GAAP, financial statements, bookkeeping, and accounting procedures. 9 minutes."
+  },
+  {
+    "name": "Financial and Banking Services (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/financial-and-banking-services-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Financial and Banking Services assessment. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "Fire Engineering (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/fire-engineering-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Fire Engineering assessment. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "Following Instructions v1 - UK (R1)",
+    "url": "https://www.shl.com/products/product-catalog/view/following-instructions-v1-uk-r1/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Following Instructions v1 - UK (R1). Type: knowledge and skills assessment"
+  },
+  {
+    "name": "Following Instructions v1 - US (R2)",
+    "url": "https://www.shl.com/products/product-catalog/view/following-instructions-v1-us-r2/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Following Instructions v1 - US (R2). Type: knowledge and skills assessment"
+  },
+  {
+    "name": "Food and Beverage Services (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/food-and-beverage-services-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Food and Beverage Services assessment. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "Food Science (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/food-science-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Food Science assessment. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "Front Office Management (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/front-office-management-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Front Office Management assessment. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "Fundamentals of Chemistry (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/fundamentals-of-chemistry-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Fundamentals of Chemistry assessment. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "Fundamentals of Physics (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/fundamentals-of-physics-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Fundamentals of Physics assessment. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "General Diseases (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/general-diseases-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "General Diseases assessment. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "Geoinformatics Engineering (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/geoinformatics-engineering-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Geoinformatics Engineering assessment. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "Geoscience Engineering (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/geoscience-engineering-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Geoscience Engineering assessment. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "GIT (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/git-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "GIT assessment. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "Global Skills Assessment",
+    "url": "https://www.shl.com/products/product-catalog/view/global-skills-assessment/",
+    "test_type": "C K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Broad skills assessment measuring competencies and knowledge across multiple domains. Used for talent audits, development planning, and organizational skills mapping. 16 minutes."
+  },
+  {
+    "name": "Graduate Scenarios",
+    "url": "https://www.shl.com/products/product-catalog/view/graduate-scenarios/",
+    "test_type": "B",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Situational judgement test designed specifically for graduate-level candidates. Presents realistic workplace scenarios for entry-level professional roles. Untimed."
+  },
+  {
+    "name": "Graduate Scenarios Narrative Report",
+    "url": "https://www.shl.com/products/product-catalog/view/graduate-scenarios-narrative-report/",
+    "test_type": "B",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Graduate Scenarios Narrative Report. Type: situational judgment/biodata assessment"
+  },
+  {
+    "name": "Graduate Scenarios Profile Report",
+    "url": "https://www.shl.com/products/product-catalog/view/graduate-scenarios-profile-report/",
+    "test_type": "B",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Graduate Scenarios Profile Report. Type: situational judgment/biodata assessment"
+  },
+  {
+    "name": "Hibernate (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/hibernate-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Hibernate assessment. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "HIPAA (Security)",
+    "url": "https://www.shl.com/products/product-catalog/view/hipaa-security/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "Yes",
+    "description": "Knowledge test on HIPAA security provisions, privacy rules, and healthcare data protection requirements. 15 minutes."
+  },
+  {
+    "name": "HiPo Assessment Report 1.0",
+    "url": "https://www.shl.com/products/product-catalog/view/hipo-assessment-report-1-0/",
+    "test_type": "C P",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "HiPo Assessment Report 1.0. Type: competency assessment, personality and behavioral assessment"
+  },
+  {
+    "name": "HiPo Assessment Report 2.0",
+    "url": "https://www.shl.com/products/product-catalog/view/hipo-assessment-report-2-0/",
+    "test_type": "C P",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "HiPo Assessment Report 2.0. Type: competency assessment, personality and behavioral assessment"
+  },
+  {
+    "name": "HiPo Unlocking Potential Report 2.0",
+    "url": "https://www.shl.com/products/product-catalog/view/hipo-unlocking-potential-report-2-0/",
+    "test_type": "C",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "HiPo Unlocking Potential Report 2.0. Type: competency assessment"
+  },
+  {
+    "name": "Housekeeping (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/housekeeping-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Housekeeping assessment. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "HTML/CSS (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/htmlcss-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "HTML/CSS assessment. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "HTML5 (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/html5-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "HTML5 assessment. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "Human Resources (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/human-resources-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Human Resources assessment. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "IBM DataStage (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/ibm-datastage-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "IBM DataStage assessment. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "IBM Sterling Order Management System (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/ibm-sterling-order-management-system-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "IBM Sterling Order Management System assessment. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "Industrial Engineering (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/industrial-engineering-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Industrial Engineering assessment. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "Informatica (Architecture) (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/informatica-architecture-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Informatica (Architecture) assessment. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "Informatica (Developer) (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/informatica-developer-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Informatica (Developer) assessment. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "Instrumentation Engineering (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/instrumentation-engineering-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Instrumentation Engineering assessment. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "Interpersonal Communications",
+    "url": "https://www.shl.com/products/product-catalog/view/interpersonal-communications/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "Yes",
+    "description": "Interpersonal Communications. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "Interviewing and Hiring Concepts (U.S.)",
+    "url": "https://www.shl.com/products/product-catalog/view/interviewing-and-hiring-concepts-u-s/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "Yes",
+    "description": "Interviewing and Hiring Concepts (U.S.). Type: knowledge and skills assessment"
+  },
+  {
+    "name": "iOS Development (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/ios-development-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "iOS Development assessment. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "ITIL (IT Infrastructure Library) (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/itil-it-infrastructure-library-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "ITIL (IT Infrastructure Library) assessment. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "Java 2 Platform Enterprise Edition 1.4 Fundamental",
+    "url": "https://www.shl.com/products/product-catalog/view/java-2-platform-enterprise-edition-1-4-fundamental/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "Yes",
+    "description": "Java 2 Platform Enterprise Edition 1.4 Fundamental. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "Java 8 (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/java-8-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Java 8 assessment. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "Java Design Patterns (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/java-design-patterns-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Java Design Patterns assessment. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "Java Frameworks (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/java-frameworks-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Java Frameworks assessment. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "Java Platform Enterprise Edition 7 (Java EE 7)",
+    "url": "https://www.shl.com/products/product-catalog/view/java-platform-enterprise-edition-7-java-ee-7/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "Yes",
+    "description": "Java Platform Enterprise Edition 7 (Java EE 7). Type: knowledge and skills assessment"
+  },
+  {
+    "name": "Java Web Services (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/java-web-services-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Java Web Services assessment. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "JavaScript (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/javascript-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "JavaScript assessment. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "Jenkins (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/jenkins-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Jenkins assessment. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "Job Control Language (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/job-control-language-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Job Control Language assessment. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "jQuery (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/jquery-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "jQuery assessment. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "Kubernetes (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/kubernetes-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Kubernetes assessment. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "Linux Administration (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/linux-administration-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Linux Administration assessment. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "Linux Operating System",
+    "url": "https://www.shl.com/products/product-catalog/view/linux-operating-system/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Linux Operating System. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "Linux Programming (General)",
+    "url": "https://www.shl.com/products/product-catalog/view/linux-programming-general/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "Yes",
+    "description": "Knowledge test on Linux programming including system calls, shell scripting, file systems, and process management. 25 minutes."
+  },
+  {
+    "name": "Load Runner (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/load-runner-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Load Runner assessment. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "Management Scenarios",
+    "url": "https://www.shl.com/products/product-catalog/view/management-scenarios/",
+    "test_type": "B",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Management Scenarios. Type: situational judgment/biodata assessment"
+  },
+  {
+    "name": "Managerial Scenarios Candidate Report",
+    "url": "https://www.shl.com/products/product-catalog/view/managerial-scenarios-candidate-report/",
+    "test_type": "B",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Managerial Scenarios Candidate Report. Type: situational judgment/biodata assessment"
+  },
+  {
+    "name": "Managerial Scenarios Narrative Report",
+    "url": "https://www.shl.com/products/product-catalog/view/managerial-scenarios-narrative-report/",
+    "test_type": "B",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Managerial Scenarios Narrative Report. Type: situational judgment/biodata assessment"
+  },
+  {
+    "name": "Managerial Scenarios Profile Report",
+    "url": "https://www.shl.com/products/product-catalog/view/managerial-scenarios-profile-report/",
+    "test_type": "B",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Managerial Scenarios Profile Report. Type: situational judgment/biodata assessment"
+  },
+  {
+    "name": "Manual Testing (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/manual-testing-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Manual Testing assessment. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "Manufac. & Indust. - Mechanical & Vigilance 8.0",
+    "url": "https://www.shl.com/products/product-catalog/view/mechanical-and-vigilance-focus-8-0/",
+    "test_type": "A P",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Manufac. & Indust. - Mechanical & Vigilance 8.0. Type: ability and aptitude test, personality and behavioral assessment"
+  },
+  {
+    "name": "Manufac. & Indust. - Safety & Dependability 8.0",
+    "url": "https://www.shl.com/products/product-catalog/view/safety-and-dependability-focus-8-0/",
+    "test_type": "P",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Manufac. & Indust. - Safety & Dependability 8.0. Type: personality and behavioral assessment"
+  },
+  {
+    "name": "Manufacturing & Industrial - Essential Focus 8.0",
+    "url": "https://www.shl.com/products/product-catalog/view/essential-focus-8-0/",
+    "test_type": "P",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Manufacturing & Industrial - Essential Focus 8.0. Type: personality and behavioral assessment"
+  },
+  {
+    "name": "Manufacturing & Industrial - Mechanical Focus 8.0",
+    "url": "https://www.shl.com/products/product-catalog/view/mechanical-focus-8-0/",
+    "test_type": "A P",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Manufacturing & Industrial - Mechanical Focus 8.0. Type: ability and aptitude test, personality and behavioral assessment"
+  },
+  {
+    "name": "Manufacturing & Industrial - Vigilance Focus 8.0",
+    "url": "https://www.shl.com/products/product-catalog/view/vigilance-focus-8-0/",
+    "test_type": "A P",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Manufacturing & Industrial - Vigilance Focus 8.0. Type: ability and aptitude test, personality and behavioral assessment"
+  },
+  {
+    "name": "Marketing (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/marketing-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Marketing assessment. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "Maven (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/maven-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Maven assessment. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "Mechanical Engineering (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/mechanical-engineering-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Mechanical Engineering assessment. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "Mechatronics Engineering (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/mechatronics-engineering-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Mechatronics Engineering assessment. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "Medical Terminology (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/medical-terminology-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Knowledge test on medical terminology, anatomical terms, and healthcare vocabulary. 3 minutes."
+  },
+  {
+    "name": "Metallurgical Engineering (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/metallurgical-engineering-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Metallurgical Engineering assessment. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "MFS 360 Enterprise Leadership Report",
+    "url": "https://www.shl.com/products/product-catalog/view/mfs-360-enterprise-leadership-report/",
+    "test_type": "D",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "360-degree feedback report for enterprise leadership assessment. Combines multi-rater feedback for senior leadership development and selection."
+  },
+  {
+    "name": "MFS 360 UCF Group Report",
+    "url": "https://www.shl.com/products/product-catalog/view/mfs-360-ucf-group-report/",
+    "test_type": "D",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "MFS 360 UCF Group Report. Type: development and 360 assessment"
+  },
+  {
+    "name": "MFS 360 UCF Performance Potential Dev Tips Report",
+    "url": "https://www.shl.com/products/product-catalog/view/mfs-360-ucf-performance-potential-dev-tips-report/",
+    "test_type": "D",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "MFS 360 UCF Performance Potential Dev Tips Report. Type: development and 360 assessment"
+  },
+  {
+    "name": "MFS 360 UCF Standard Report",
+    "url": "https://www.shl.com/products/product-catalog/view/mfs-360-ucf-standard-report/",
+    "test_type": "D",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "MFS 360 UCF Standard Report. Type: development and 360 assessment"
+  },
+  {
+    "name": "Micro Focus Unified Functional Testing (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/micro-focus-unified-functional-testing-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Micro Focus Unified Functional Testing assessment. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "Microservices (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/microservices-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Microservices assessment. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "Microsoft Dynamics Development (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/microsoft-dynamics-development-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Microsoft Dynamics Development assessment. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "Microsoft Excel 365 - Essentials (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/microsoft-excel-365-essentials-new/",
+    "test_type": "K S",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Microsoft Excel 365 - Essentials assessment. Type: knowledge and skills assessment, simulation-based assessment"
+  },
+  {
+    "name": "Microsoft Excel 365 (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/microsoft-excel-365-new/",
+    "test_type": "K S",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Full Microsoft Excel 365 assessment combining knowledge and hands-on simulation of spreadsheet operations. 35 minutes."
+  },
+  {
+    "name": "Microsoft Outlook 2013 (adaptive)",
+    "url": "https://www.shl.com/products/product-catalog/view/microsoft-outlook-2013-adaptive/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "Yes",
+    "description": "Microsoft Outlook 2013 (adaptive). Type: knowledge and skills assessment"
+  },
+  {
+    "name": "Microsoft PowerPoint 365 - Essentials (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/microsoft-powerpoint-365-essentials-new/",
+    "test_type": "K S",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Microsoft PowerPoint 365 - Essentials assessment. Type: knowledge and skills assessment, simulation-based assessment"
+  },
+  {
+    "name": "Microsoft SQL Server 2014 Programming",
+    "url": "https://www.shl.com/products/product-catalog/view/microsoft-sql-server-2014-programming/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "Yes",
+    "description": "Microsoft SQL Server 2014 Programming. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "Microsoft Windows Server 2012 Administration",
+    "url": "https://www.shl.com/products/product-catalog/view/microsoft-windows-server-2012-administration/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "Yes",
+    "description": "Microsoft Windows Server 2012 Administration. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "Microsoft Word 365 - Essentials (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/microsoft-word-365-essentials-new/",
+    "test_type": "K S",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Essential Microsoft Word 365 skills assessment for basic document handling and formatting. 25 minutes."
+  },
+  {
+    "name": "Microsoft Word 365 (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/microsoft-word-365-new/",
+    "test_type": "S K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Full Microsoft Word 365 assessment combining knowledge and hands-on simulation of document creation. 35 minutes."
+  },
+  {
+    "name": "Mineral Engineering (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/mineral-engineering-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Mineral Engineering assessment. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "Mining Engineering (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/mining-engineering-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Mining Engineering assessment. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "Mobility (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/mobility-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Mobility assessment. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "Molecular Biology (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/molecular-biology-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Molecular Biology assessment. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "MongoDB (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/mongodb-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "MongoDB assessment. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "Motivation Questionnaire MQM5",
+    "url": "https://www.shl.com/products/product-catalog/view/motivation-questionnaire-mqm5/",
+    "test_type": "P",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Motivation Questionnaire MQM5. Type: personality and behavioral assessment"
+  },
+  {
+    "name": "MQ Candidate Motivation Report",
+    "url": "https://www.shl.com/products/product-catalog/view/mq-candidate-motivation-report/",
+    "test_type": "P",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Motivation Questionnaire report measuring what drives and motivates candidates in the workplace."
+  },
+  {
+    "name": "MQ Employee Motivation Report",
+    "url": "https://www.shl.com/products/product-catalog/view/mq-employee-motivation-report/",
+    "test_type": "P",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "MQ Employee Motivation Report. Type: personality and behavioral assessment"
+  },
+  {
+    "name": "MQ Motivation Report Pack",
+    "url": "https://www.shl.com/products/product-catalog/view/mq-motivation-report-pack/",
+    "test_type": "P",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "MQ Motivation Report Pack. Type: personality and behavioral assessment"
+  },
+  {
+    "name": "MQ Profile",
+    "url": "https://www.shl.com/products/product-catalog/view/mq-profile/",
+    "test_type": "P",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "MQ Profile. Type: personality and behavioral assessment"
+  },
+  {
+    "name": "MS Access (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/ms-access-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "MS Access assessment. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "MS Excel (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/ms-excel-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Microsoft Excel knowledge test covering formulas, functions, data analysis, and spreadsheet operations. 6 minutes."
+  },
+  {
+    "name": "MS Office Basic Computer Literacy (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/ms-office-basic-computer-literacy-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "MS Office Basic Computer Literacy assessment. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "MS Office Basic Computer Literacy (Sim) (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/ms-office-basic-computer-literacy-sim-new/",
+    "test_type": "S",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "MS Office Basic Computer Literacy (Sim) assessment. Type: simulation-based assessment"
+  },
+  {
+    "name": "MS PowerPoint (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/ms-powerpoint-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "MS PowerPoint assessment. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "MS Word (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/ms-word-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Microsoft Word knowledge test covering document formatting, styles, templates, and word processing operations. 4 minutes."
+  },
+  {
+    "name": "MuleSoft Development (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/mulesoft-development-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "MuleSoft Development assessment. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "Multitasking Ability",
+    "url": "https://www.shl.com/products/product-catalog/view/multitasking-ability/",
+    "test_type": "A K S",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Multitasking Ability. Type: ability and aptitude test, knowledge and skills assessment, simulation-based assessment"
+  },
+  {
+    "name": "Networking and Implementation (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/networking-and-implementation-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Knowledge test on networking concepts including TCP/IP, protocols, routing, and network implementation. 7 minutes."
+  },
+  {
+    "name": "Node.js (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/node-js-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Node.js assessment. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "Nursing (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/nursing-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Nursing assessment. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "Occupational Personality Questionnaire OPQ32r",
+    "url": "https://www.shl.com/products/product-catalog/view/occupational-personality-questionnaire-opq32r/",
+    "test_type": "P",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "The OPQ32r is SHL's flagship personality questionnaire measuring 32 workplace behavioural dimensions including strategic thinking, influencing style, and leadership. Widely used for selection, development, team building across all levels from graduate to senior executive and CXO. 25 minutes, untimed feel. Available in 35+ languages."
+  },
+  {
+    "name": "Operations Management (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/operations-management-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Operations Management assessment. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "OPQ Candidate Plus Report",
+    "url": "https://www.shl.com/products/product-catalog/view/opq-candidate-plus-report/",
+    "test_type": "P",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "OPQ Candidate Plus Report. Type: personality and behavioral assessment"
+  },
+  {
+    "name": "OPQ Candidate Report 2.0",
+    "url": "https://www.shl.com/products/product-catalog/view/opq-candidate-report-2-0/",
+    "test_type": "P",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "OPQ Candidate Report 2.0. Type: personality and behavioral assessment"
+  },
+  {
+    "name": "OPQ Emotional Intelligence Report",
+    "url": "https://www.shl.com/products/product-catalog/view/opq-emotional-intelligence-report/",
+    "test_type": "P",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "OPQ Emotional Intelligence Report. Type: personality and behavioral assessment"
+  },
+  {
+    "name": "OPQ Leadership Report",
+    "url": "https://www.shl.com/products/product-catalog/view/opq-leadership-report/",
+    "test_type": "P",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Report generated from OPQ32r that provides leadership-focused interpretation of personality data. Ideal for senior leadership selection, executive assessment, and leadership development."
+  },
+  {
+    "name": "OPQ Manager Plus Report",
+    "url": "https://www.shl.com/products/product-catalog/view/opq-manager-plus-report/",
+    "test_type": "P",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "OPQ Manager Plus Report. Type: personality and behavioral assessment"
+  },
+  {
+    "name": "OPQ Manager Plus Report 2.0",
+    "url": "https://www.shl.com/products/product-catalog/view/opq-manager-plus-report-2-0/",
+    "test_type": "P",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "OPQ Manager Plus Report 2.0. Type: personality and behavioral assessment"
+  },
+  {
+    "name": "OPQ Maximising your Learning Report",
+    "url": "https://www.shl.com/products/product-catalog/view/opq-maximising-your-learning-report/",
+    "test_type": "P",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "OPQ Maximising your Learning Report. Type: personality and behavioral assessment"
+  },
+  {
+    "name": "OPQ MQ Sales Report",
+    "url": "https://www.shl.com/products/product-catalog/view/opq-mq-sales-report/",
+    "test_type": "P",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Sales-specific OPQ report with optional Motivation Questionnaire integration. Provides sales-framed personality interpretation emphasizing behaviours tied to sales success."
+  },
+  {
+    "name": "OPQ Premium Plus Report",
+    "url": "https://www.shl.com/products/product-catalog/view/opq-premium-plus-report/",
+    "test_type": "P",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "OPQ Premium Plus Report. Type: personality and behavioral assessment"
+  },
+  {
+    "name": "OPQ Premium Plus Report 2.0",
+    "url": "https://www.shl.com/products/product-catalog/view/opq-premium-plus-report-2-0/",
+    "test_type": "P",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "OPQ Premium Plus Report 2.0. Type: personality and behavioral assessment"
+  },
+  {
+    "name": "OPQ Profile Report",
+    "url": "https://www.shl.com/products/product-catalog/view/opq-profile-report/",
+    "test_type": "P",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "OPQ Profile Report. Type: personality and behavioral assessment"
+  },
+  {
+    "name": "OPQ Team Impact Group Development Report",
+    "url": "https://www.shl.com/products/product-catalog/view/opq-team-impact-group-development-report/",
+    "test_type": "P",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "OPQ Team Impact Group Development Report. Type: personality and behavioral assessment"
+  },
+  {
+    "name": "OPQ Team Impact Individual Development Report",
+    "url": "https://www.shl.com/products/product-catalog/view/opq-team-impact-individual-development-report/",
+    "test_type": "P",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "OPQ Team Impact Individual Development Report. Type: personality and behavioral assessment"
+  },
+  {
+    "name": "OPQ Team Impact Selection Report",
+    "url": "https://www.shl.com/products/product-catalog/view/opq-team-impact-selection-report/",
+    "test_type": "P",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "OPQ Team Impact Selection Report. Type: personality and behavioral assessment"
+  },
+  {
+    "name": "OPQ Team Types & Leadership Styles Profile",
+    "url": "https://www.shl.com/products/product-catalog/view/opq-team-types-and-leadership-styles-profile/",
+    "test_type": "P",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "OPQ-based team role and leadership style profile visualization."
+  },
+  {
+    "name": "OPQ Team Types and Leadership Styles Report",
+    "url": "https://www.shl.com/products/product-catalog/view/opq-team-types-and-leadership-styles-report/",
+    "test_type": "P",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "OPQ-based report showing team role preferences and leadership style based on personality assessment results."
+  },
+  {
+    "name": "OPQ UCF Development Action Planner Report 1.0",
+    "url": "https://www.shl.com/products/product-catalog/view/opq-ucf-development-action-planner-report/",
+    "test_type": "P",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "OPQ UCF Development Action Planner Report 1.0. Type: personality and behavioral assessment"
+  },
+  {
+    "name": "OPQ UCF Development Action Planner Report 2.0",
+    "url": "https://www.shl.com/products/product-catalog/view/opq-ucf-development-action-planner-report-2-0/",
+    "test_type": "P",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "OPQ UCF Development Action Planner Report 2.0. Type: personality and behavioral assessment"
+  },
+  {
+    "name": "OPQ Universal Competency Report 1.0",
+    "url": "https://www.shl.com/products/product-catalog/view/opq-universal-competency-report/",
+    "test_type": "P",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "OPQ Universal Competency Report 1.0. Type: personality and behavioral assessment"
+  },
+  {
+    "name": "OPQ Universal Competency Report 2.0",
+    "url": "https://www.shl.com/products/product-catalog/view/opq-universal-competency-report-2-0/",
+    "test_type": "P",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Report generated from OPQ32r results mapping personality to the Universal Competency Framework (UCF). Used for competency-based selection and benchmarking against role profiles."
+  },
+  {
+    "name": "OPQ User and Managers Report",
+    "url": "https://www.shl.com/products/product-catalog/view/opq-user-and-managers-report/",
+    "test_type": "P",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "OPQ User and Managers Report. Type: personality and behavioral assessment"
+  },
+  {
+    "name": "OPQ User Report",
+    "url": "https://www.shl.com/products/product-catalog/view/opq-user-report/",
+    "test_type": "P S",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "OPQ User Report. Type: personality and behavioral assessment, simulation-based assessment"
+  },
+  {
+    "name": "Oracle DBA (Advanced Level) (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/oracle-dba-advanced-level-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Oracle DBA (Advanced Level) assessment. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "Oracle DBA (Entry Level) (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/oracle-dba-entry-level-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Oracle DBA (Entry Level) assessment. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "Oracle PL/SQL (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/oracle-plsql-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Oracle PL/SQL assessment. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "Oracle WebLogic Server (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/oracle-weblogic-server-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Oracle WebLogic Server assessment. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "Organic Chemistry (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/organic-chemistry-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Organic Chemistry assessment. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "Paint Technology (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/paint-technology-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Paint Technology assessment. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "Pediatrics (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/pediatrics-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Pediatrics assessment. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "Pega Development (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/pega-development-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Pega Development assessment. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "Perl (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/perl-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Perl assessment. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "Petrochemical Engineering (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/petrochemical-engineering-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Petrochemical Engineering assessment. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "Petroleum Engineering (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/petroleum-engineering-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Petroleum Engineering assessment. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "Pharmaceutical Analysis (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/pharmaceutical-analysis-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Pharmaceutical Analysis assessment. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "Pharmaceutical Chemistry (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/pharmaceutical-chemistry-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Pharmaceutical Chemistry assessment. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "Pharmaceutical Science (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/pharmaceutical-science-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Pharmaceutical Science assessment. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "Pharmaceutics (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/pharmaceutics-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Pharmaceutics assessment. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "Pharmacology (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/pharmacology-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Pharmacology assessment. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "PHP (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/php-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "PHP assessment. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "PJM Development Report",
+    "url": "https://www.shl.com/products/product-catalog/view/pjm-development-report/",
+    "test_type": "C A P",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "PJM Development Report. Type: competency assessment, ability and aptitude test, personality and behavioral assessment"
+  },
+  {
+    "name": "PJM Selection Report",
+    "url": "https://www.shl.com/products/product-catalog/view/pjm-selection-report/",
+    "test_type": "A C P",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Personnel and Job Match selection report combining ability, competency, and personality data for role-fit evaluation."
+  },
+  {
+    "name": "Polymer Engineering (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/polymer-engineering-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Polymer Engineering assessment. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "Power Electronics and Drives (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/power-electronics-and-drives-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Power Electronics and Drives assessment. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "Power System Engineering (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/power-system-engineering-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Power System Engineering assessment. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "Prism (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/prism-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Prism assessment. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "Production and Industrial Engineering (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/production-and-industrial-engineering-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Production and Industrial Engineering assessment. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "Production Engineering (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/production-engineering-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Production Engineering assessment. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "Programming Concepts",
+    "url": "https://www.shl.com/products/product-catalog/view/programming-concepts/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "Yes",
+    "description": "Programming Concepts. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "Project Management (2013)",
+    "url": "https://www.shl.com/products/product-catalog/view/project-management-2013/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "Yes",
+    "description": "Project Management (2013). Type: knowledge and skills assessment"
+  },
+  {
+    "name": "Proofreading v1",
+    "url": "https://www.shl.com/products/product-catalog/view/proofreading-v1/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Proofreading v1. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "Python (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/python-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Knowledge test on Python programming covering syntax, data structures, OOP, libraries, and Pythonic patterns."
+  },
+  {
+    "name": "R Programming (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/r-programming-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "R Programming assessment. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "ReactJS (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/reactjs-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "ReactJS assessment. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "Reading Comprehension - English v1",
+    "url": "https://www.shl.com/products/product-catalog/view/reading-comprehension-english-v1/",
+    "test_type": "A",
+    "remote_testing": "Yes",
+    "adaptive_irt": "Yes",
+    "description": "Reading Comprehension - English v1. Type: ability and aptitude test"
+  },
+  {
+    "name": "Reading Comprehension - Spanish v1",
+    "url": "https://www.shl.com/products/product-catalog/view/reading-comprehension-spanish-v1/",
+    "test_type": "A",
+    "remote_testing": "Yes",
+    "adaptive_irt": "Yes",
+    "description": "Reading Comprehension - Spanish v1. Type: ability and aptitude test"
+  },
+  {
+    "name": "Reading Comprehension v2",
+    "url": "https://www.shl.com/products/product-catalog/view/reading-comprehension-v2/",
+    "test_type": "A",
+    "remote_testing": "Yes",
+    "adaptive_irt": "Yes",
+    "description": "Reading Comprehension v2. Type: ability and aptitude test"
+  },
+  {
+    "name": "RemoteWorkQ",
+    "url": "https://www.shl.com/products/product-catalog/view/remoteworkq/",
+    "test_type": "C",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "RemoteWorkQ. Type: competency assessment"
+  },
+  {
+    "name": "RemoteWorkQ Manager Report",
+    "url": "https://www.shl.com/products/product-catalog/view/remoteworkq-manager-report/",
+    "test_type": "C",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "RemoteWorkQ Manager Report. Type: competency assessment"
+  },
+  {
+    "name": "RemoteWorkQ Participant Report",
+    "url": "https://www.shl.com/products/product-catalog/view/remoteworkq-participant-report/",
+    "test_type": "C",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "RemoteWorkQ Participant Report. Type: competency assessment"
+  },
+  {
+    "name": "RESTful Web Services (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/restful-web-services-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Knowledge test on REST API design principles, HTTP methods, status codes, authentication, and web service architecture. 12 minutes."
+  },
+  {
+    "name": "Retail Sales and Service Simulation",
+    "url": "https://www.shl.com/products/product-catalog/view/retail-sales-and-service-simulation/",
+    "test_type": "B K S A",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Retail Sales and Service Simulation. Type: situational judgment/biodata assessment, knowledge and skills assessment, simulation-based assessment, ability and aptitude test"
+  },
+  {
+    "name": "Reviewing Forms - US (R1)",
+    "url": "https://www.shl.com/products/product-catalog/view/reviewing-forms-us-r1/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Reviewing Forms - US (R1). Type: knowledge and skills assessment"
+  },
+  {
+    "name": "Ruby (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/ruby-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Ruby assessment. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "Ruby on Rails (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/ruby-on-rails-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Ruby on Rails assessment. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "Sales & Service Phone Simulation",
+    "url": "https://www.shl.com/products/product-catalog/view/sales-and-service-phone-simulation/",
+    "test_type": "S B",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Sales & Service Phone Simulation. Type: simulation-based assessment, situational judgment/biodata assessment"
+  },
+  {
+    "name": "Sales Interview Guide",
+    "url": "https://www.shl.com/products/product-catalog/view/sales-interview-guide/",
+    "test_type": "P P",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Sales Interview Guide. Type: personality and behavioral assessment, personality and behavioral assessment"
+  },
+  {
+    "name": "Sales Profiler Cards",
+    "url": "https://www.shl.com/products/product-catalog/view/sales-profiler-cards/",
+    "test_type": "P",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Sales Profiler Cards. Type: personality and behavioral assessment"
+  },
+  {
+    "name": "Sales Transformation 1.0 - Individual Contributor",
+    "url": "https://www.shl.com/products/product-catalog/view/sales-transformation-report-individual-contributor/",
+    "test_type": "P",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Sales Transformation 1.0 - Individual Contributor. Type: personality and behavioral assessment"
+  },
+  {
+    "name": "Sales Transformation 2.0 - Individual Contributor",
+    "url": "https://www.shl.com/products/product-catalog/view/salestransformationreport2-0-individualcontributor/",
+    "test_type": "P",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Assessment of digital-first selling behaviours for individual contributor sales roles. Evaluates adaptability to modern sales environments."
+  },
+  {
+    "name": "Sales Transformation Report 1.0 - Sales Manager",
+    "url": "https://www.shl.com/products/product-catalog/view/sales-transformation-report-sales-manager/",
+    "test_type": "P",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Sales Transformation Report 1.0 - Sales Manager. Type: personality and behavioral assessment"
+  },
+  {
+    "name": "Sales Transformation Report 2.0 - Sales Manager",
+    "url": "https://www.shl.com/products/product-catalog/view/sales-transformation-report-2-0-sales-manager/",
+    "test_type": "P",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Sales Transformation Report 2.0 - Sales Manager. Type: personality and behavioral assessment"
+  },
+  {
+    "name": "Salesforce Development (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/salesforce-development-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Salesforce Development assessment. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "SAP ABAP (Advanced Level) (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/sap-abap-advanced-level-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "SAP ABAP (Advanced Level) assessment. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "SAP ABAP (Intermediate Level) (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/sap-abap-intermediate-level-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "SAP ABAP (Intermediate Level) assessment. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "SAP Basis (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/sap-basis-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "SAP Basis assessment. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "SAP Business Objects WebI (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/sap-business-objects-webi-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "SAP Business Objects WebI assessment. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "SAP BW (Business Warehouse) (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/sap-bw-business-warehouse-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "SAP BW (Business Warehouse) assessment. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "SAP HCM (Human Capital Management) (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/sap-hcm-human-capital-management-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "SAP HCM (Human Capital Management) assessment. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "SAP Hybris (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/sap-hybris-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "SAP Hybris assessment. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "SAP Materials Management (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/sap-materials-management-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "SAP Materials Management assessment. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "SAP SD (Sales and Distribution) (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/sap-sd-sales-and-distribution-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "SAP SD (Sales and Distribution) assessment. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "Search Engine Optimization (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/search-engine-optimization-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Search Engine Optimization assessment. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "Selenium (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/selenium-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Selenium assessment. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "Shell Scripting (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/shell-scripting-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Shell Scripting assessment. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "SHL Verify Interactive - Inductive Reasoning",
+    "url": "https://www.shl.com/products/product-catalog/view/shl-verify-interactive-inductive-reasoning/",
+    "test_type": "A S",
+    "remote_testing": "Yes",
+    "adaptive_irt": "Yes",
+    "description": "Adaptive inductive reasoning test measuring ability to identify patterns, think conceptually, and generate hypotheses from novel information."
+  },
+  {
+    "name": "SHL Verify Interactive \u2013 Deductive Reasoning",
+    "url": "https://www.shl.com/products/product-catalog/view/shl-verify-interactive-deductive-reasoning/",
+    "test_type": "A S",
+    "remote_testing": "Yes",
+    "adaptive_irt": "Yes",
+    "description": "SHL Verify Interactive \u2013 Deductive Reasoning. Type: ability and aptitude test, simulation-based assessment"
+  },
+  {
+    "name": "SHL Verify Interactive \u2013 Numerical Reasoning",
+    "url": "https://www.shl.com/products/product-catalog/view/shl-verify-interactive-numerical-reasoning/",
+    "test_type": "A S",
+    "remote_testing": "Yes",
+    "adaptive_irt": "Yes",
+    "description": "SHL Verify Interactive \u2013 Numerical Reasoning. Type: ability and aptitude test, simulation-based assessment"
+  },
+  {
+    "name": "SHL Verify Interactive G+",
+    "url": "https://www.shl.com/products/product-catalog/view/shl-verify-interactive-g/",
+    "test_type": "A",
+    "remote_testing": "Yes",
+    "adaptive_irt": "Yes",
+    "description": "Adaptive general cognitive ability test combining inductive, numerical, and deductive reasoning. Single assessment covering all three reasoning domains. 36 minutes. Suitable for graduate to senior levels. Available in 30+ languages."
+  },
+  {
+    "name": "SHL Verify Interactive Numerical Calculation",
+    "url": "https://www.shl.com/products/product-catalog/view/shl-verify-interactive-numerical-calculation/",
+    "test_type": "A",
+    "remote_testing": "Yes",
+    "adaptive_irt": "Yes",
+    "description": "SHL Verify Interactive Numerical Calculation. Type: ability and aptitude test"
+  },
+  {
+    "name": "Siebel Development (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/siebel-development-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Siebel Development assessment. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "Smart Interview Live",
+    "url": "https://www.shl.com/products/product-catalog/view/smart-interview-live/",
+    "test_type": "P",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Smart Interview Live. Type: personality and behavioral assessment"
+  },
+  {
+    "name": "Smart Interview Live Coding",
+    "url": "https://www.shl.com/products/product-catalog/view/smart-interview-live-coding/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Adaptive live-coding interview platform where interviewers can frame language-specific tasks. Suitable for evaluating practical coding skills in any programming language."
+  },
+  {
+    "name": "Smart Interview On Demand",
+    "url": "https://www.shl.com/products/product-catalog/view/smart-interview-on-demand/",
+    "test_type": "P",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Smart Interview On Demand. Type: personality and behavioral assessment"
+  },
+  {
+    "name": "Social Media (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/social-media-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Social Media assessment. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "Software Business Analysis",
+    "url": "https://www.shl.com/products/product-catalog/view/software-business-analysis/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "Yes",
+    "description": "Software Business Analysis. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "SonarQube (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/sonarqube-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "SonarQube assessment. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "Spelling (U.S.) (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/spelling-u-s-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Spelling (U.S.) assessment. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "Split Screen Typing Test - Form 1",
+    "url": "https://www.shl.com/products/product-catalog/view/split-screen-typing-test-form-1/",
+    "test_type": "A K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Split Screen Typing Test - Form 1. Type: ability and aptitude test, knowledge and skills assessment"
+  },
+  {
+    "name": "Spring (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/spring-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Knowledge test on the Spring Framework including dependency injection, Spring Boot, Spring MVC, data access, and microservice architecture patterns. 9 minutes."
+  },
+  {
+    "name": "SQL (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/sql-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "SQL knowledge test covering queries, joins, subqueries, indexing, normalization, and relational database concepts. 9 minutes."
+  },
+  {
+    "name": "SQL Server (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/sql-server-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "SQL Server assessment. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "SQL Server Analysis Services (SSAS) (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/sql-server-analysis-services-%28ssas%29-%28new%29/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "SQL Server Analysis Services (SSAS) assessment. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "SQL Server Integration Services (SSIS) (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/sql-server-integration-services-ssis-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "SQL Server Integration Services (SSIS) assessment. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "SQL Server Reporting Services (SSRS) (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/sql-server-reporting-services-ssrs-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "SQL Server Reporting Services (SSRS) assessment. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "Statistical Analysis System (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/statistical-analysis-system-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Statistical Analysis System assessment. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "Struts (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/struts-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Struts assessment. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "SVAR - Spoken English (AUS)",
+    "url": "https://www.shl.com/products/product-catalog/view/svar-spoken-english-aus/",
+    "test_type": "S",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "SVAR - Spoken English (AUS). Type: simulation-based assessment"
+  },
+  {
+    "name": "SVAR - Spoken English (Indian Accent)  (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/svar-spoken-english-indian-accent-new/",
+    "test_type": "S",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "SVAR - Spoken English (Indian Accent) assessment. Type: simulation-based assessment"
+  },
+  {
+    "name": "SVAR - Spoken English (U.K.)",
+    "url": "https://www.shl.com/products/product-catalog/view/svar-spoken-english-u-k/",
+    "test_type": "S",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "SVAR - Spoken English (U.K.). Type: simulation-based assessment"
+  },
+  {
+    "name": "SVAR - Spoken English (US)  (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/svar-spoken-english-us-new/",
+    "test_type": "S",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Spoken English assessment calibrated for US accent. Automated speech recognition evaluates pronunciation, fluency, and comprehension for customer-facing roles."
+  },
+  {
+    "name": "SVAR - Spoken French (Canadian) (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/svar-spoken-french-canadian-new/",
+    "test_type": "S",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "SVAR - Spoken French (Canadian) assessment. Type: simulation-based assessment"
+  },
+  {
+    "name": "SVAR - Spoken French (European) (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/svar-spoken-french-european-new/",
+    "test_type": "S",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "SVAR - Spoken French (European) assessment. Type: simulation-based assessment"
+  },
+  {
+    "name": "SVAR - Spoken Spanish (Castilian) (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/svar-spoken-spanish-castilian-new/",
+    "test_type": "S",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "SVAR - Spoken Spanish (Castilian) assessment. Type: simulation-based assessment"
+  },
+  {
+    "name": "SVAR - Spoken Spanish (North American) (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/svar-spoken-spanish-north-american-new/",
+    "test_type": "S",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "SVAR - Spoken Spanish (North American) assessment. Type: simulation-based assessment"
+  },
+  {
+    "name": "Swing (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/swing-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Swing assessment. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "Tableau (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/tableau-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Tableau assessment. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "Telecommunications Engineering (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/telecommunications-engineering-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Telecommunications Engineering assessment. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "Teradata Development (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/teradata-development-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Teradata Development assessment. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "Time Management (U.S.)",
+    "url": "https://www.shl.com/products/product-catalog/view/time-management-u-s/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "Yes",
+    "description": "Time Management (U.S.). Type: knowledge and skills assessment"
+  },
+  {
+    "name": "Training Development",
+    "url": "https://www.shl.com/products/product-catalog/view/training-development/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "Yes",
+    "description": "Training Development. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "Typing (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/typing-new/",
+    "test_type": "S",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Typing assessment. Type: simulation-based assessment"
+  },
+  {
+    "name": "UiPath RPA Development (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/uipath-rpa-development-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "UiPath RPA Development assessment. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "Universal Competency Framework Interview Guide",
+    "url": "https://www.shl.com/products/product-catalog/view/universal-competency-framework-interview-guide/",
+    "test_type": "C P",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Universal Competency Framework Interview Guide. Type: competency assessment, personality and behavioral assessment"
+  },
+  {
+    "name": "Universal Competency Framework Job profiling guide",
+    "url": "https://www.shl.com/products/product-catalog/view/universal-competency-framework-job-profiling-guide/",
+    "test_type": "C P",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Universal Competency Framework Job profiling guide. Type: competency assessment, personality and behavioral assessment"
+  },
+  {
+    "name": "Universal Competency Framework Profiler Cards (44)",
+    "url": "https://www.shl.com/products/product-catalog/view/universal-competency-framework-profiler-cards-44/",
+    "test_type": "C P",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Universal Competency Framework Profiler Cards (44). Type: competency assessment, personality and behavioral assessment"
+  },
+  {
+    "name": "UNIX (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/unix-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "UNIX assessment. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "VB.NET (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/vb-net-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "VB.NET assessment. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "Verify - Deductive Reasoning",
+    "url": "https://www.shl.com/products/product-catalog/view/verify-deductive-reasoning/",
+    "test_type": "A",
+    "remote_testing": "Yes",
+    "adaptive_irt": "Yes",
+    "description": "Verify - Deductive Reasoning. Type: ability and aptitude test"
+  },
+  {
+    "name": "Verify - Following Instructions",
+    "url": "https://www.shl.com/products/product-catalog/view/verify-following-instructions/",
+    "test_type": "A",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Verify - Following Instructions. Type: ability and aptitude test"
+  },
+  {
+    "name": "Verify - G+",
+    "url": "https://www.shl.com/products/product-catalog/view/verify-g/",
+    "test_type": "A",
+    "remote_testing": "Yes",
+    "adaptive_irt": "Yes",
+    "description": "Verify - G+. Type: ability and aptitude test"
+  },
+  {
+    "name": "Verify - General Ability Screen",
+    "url": "https://www.shl.com/products/product-catalog/view/verify-general-ability-screen/",
+    "test_type": "A",
+    "remote_testing": "Yes",
+    "adaptive_irt": "Yes",
+    "description": "Verify - General Ability Screen. Type: ability and aptitude test"
+  },
+  {
+    "name": "Verify - Inductive Reasoning (2014)",
+    "url": "https://www.shl.com/products/product-catalog/view/verify-inductive-reasoning-2014/",
+    "test_type": "A",
+    "remote_testing": "Yes",
+    "adaptive_irt": "Yes",
+    "description": "Verify - Inductive Reasoning (2014). Type: ability and aptitude test"
+  },
+  {
+    "name": "Verify - Numerical Ability",
+    "url": "https://www.shl.com/products/product-catalog/view/verify-numerical-ability/",
+    "test_type": "A",
+    "remote_testing": "Yes",
+    "adaptive_irt": "Yes",
+    "description": "Verify - Numerical Ability. Type: ability and aptitude test"
+  },
+  {
+    "name": "Verify - Technical Checking - Next Generation",
+    "url": "https://www.shl.com/products/product-catalog/view/verify-technical-checking-next-generation/",
+    "test_type": "A",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Verify - Technical Checking - Next Generation. Type: ability and aptitude test"
+  },
+  {
+    "name": "Verify - Verbal Ability - Next Generation",
+    "url": "https://www.shl.com/products/product-catalog/view/verify-verbal-ability-next-generation/",
+    "test_type": "A",
+    "remote_testing": "Yes",
+    "adaptive_irt": "Yes",
+    "description": "Verify - Verbal Ability - Next Generation. Type: ability and aptitude test"
+  },
+  {
+    "name": "Verify - Working with Information",
+    "url": "https://www.shl.com/products/product-catalog/view/verify-working-with-information/",
+    "test_type": "A",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Verify - Working with Information. Type: ability and aptitude test"
+  },
+  {
+    "name": "Verify G+ - Ability Test Report",
+    "url": "https://www.shl.com/products/product-catalog/view/verify-g-ability-test-report/",
+    "test_type": "A",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Verify G+ - Ability Test Report. Type: ability and aptitude test"
+  },
+  {
+    "name": "Verify G+ - Candidate Report",
+    "url": "https://www.shl.com/products/product-catalog/view/verify-g-candidate-report/",
+    "test_type": "A",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Verify G+ - Candidate Report. Type: ability and aptitude test"
+  },
+  {
+    "name": "Verify Interactive Ability Report",
+    "url": "https://www.shl.com/products/product-catalog/view/verify-interactive-ability-report/",
+    "test_type": "A",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Verify Interactive Ability Report. Type: ability and aptitude test"
+  },
+  {
+    "name": "Verify Interactive G+ Candidate Report",
+    "url": "https://www.shl.com/products/product-catalog/view/verify-interactive-g-candidate-report/",
+    "test_type": "A",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Verify Interactive G+ Candidate Report. Type: ability and aptitude test"
+  },
+  {
+    "name": "Verify Interactive G+ Report",
+    "url": "https://www.shl.com/products/product-catalog/view/verify-interactive-g-report/",
+    "test_type": "A",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Verify Interactive G+ Report. Type: ability and aptitude test"
+  },
+  {
+    "name": "Verify Interactive Process Monitoring",
+    "url": "https://www.shl.com/products/product-catalog/view/verify-interactive-process-monitoring/",
+    "test_type": "A",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Verify Interactive Process Monitoring. Type: ability and aptitude test"
+  },
+  {
+    "name": "Virtual Assessment and Development Centers",
+    "url": "https://www.shl.com/products/product-catalog/view/virtual-assessment-and-development-centers/",
+    "test_type": "P",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Virtual Assessment and Development Centers. Type: personality and behavioral assessment"
+  },
+  {
+    "name": "Visual Basic for Applications (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/visual-basic-for-applications-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Visual Basic for Applications assessment. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "Visual Comparison - UK",
+    "url": "https://www.shl.com/products/product-catalog/view/visual-comparison-uk/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Visual Comparison - UK. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "Visual Comparison - US",
+    "url": "https://www.shl.com/products/product-catalog/view/visual-comparison-us/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Visual Comparison - US. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "VLSI and Embedded Systems (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/vlsi-and-embedded-systems-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "VLSI and Embedded Systems assessment. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "What Is The Value - US",
+    "url": "https://www.shl.com/products/product-catalog/view/what-is-the-value-us/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "Yes",
+    "description": "What Is The Value - US. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "Workplace Administration Skills (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/workplace-administration-skills-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Workplace Administration Skills assessment. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "Workplace Health and Safety (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/workplace-health-and-safety-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Workplace Health and Safety assessment. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "WriteX - Email Writing (Customer Service) (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/writex-email-writing-customer-service-new/",
+    "test_type": "S",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "WriteX - Email Writing (Customer Service) assessment. Type: simulation-based assessment"
+  },
+  {
+    "name": "WriteX - Email Writing (Managerial) (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/writex-email-writing-managerial-new/",
+    "test_type": "S",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "WriteX - Email Writing (Managerial) assessment. Type: simulation-based assessment"
+  },
+  {
+    "name": "WriteX - Email Writing (Sales) (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/writex-email-writing-sales-new/",
+    "test_type": "B S",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "WriteX - Email Writing (Sales) assessment. Type: situational judgment/biodata assessment, simulation-based assessment"
+  },
+  {
+    "name": "Written English v1",
+    "url": "https://www.shl.com/products/product-catalog/view/written-english-v1/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "Yes",
+    "description": "Written English v1. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "Written Spanish",
+    "url": "https://www.shl.com/products/product-catalog/view/written-spanish/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "Yes",
+    "description": "Written Spanish. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "Zabbix (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/zabbix-new/",
+    "test_type": "K",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "Zabbix assessment. Type: knowledge and skills assessment"
+  },
+  {
+    "name": "360 Digital Report",
+    "url": "https://www.shl.com/products/product-catalog/view/360-digital-report/",
+    "test_type": "D",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "360 Digital Report. Type: development and 360 assessment"
+  },
+  {
+    "name": "360\u00b0 Multi-Rater Feedback System (MFS)",
+    "url": "https://www.shl.com/products/product-catalog/view/360-multi-rater-feedback-system-mfs/",
+    "test_type": "D P",
+    "remote_testing": "Yes",
+    "adaptive_irt": "No",
+    "description": "360\u00b0 Multi-Rater Feedback System (MFS). Type: development and 360 assessment, personality and behavioral assessment"
+  }
+]

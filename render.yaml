@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: shl-assessment-agent
+    runtime: docker
+    repo: https://github.com/YOUR_USERNAME/shl-assessment-agent
+    plan: free
+    envVars:
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: PORT
+        value: 8000
